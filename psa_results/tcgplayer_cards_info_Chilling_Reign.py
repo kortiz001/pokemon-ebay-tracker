@@ -1,6 +1,14 @@
-cards_info = {
-    "Chilling Reign": {
-        "code": "swsh6",
-        "cards": []
-    }
-}
+cards_info = {   'Chilling Reign': {   'cards': [   {   'card_link': 'https://www.tcgplayer.com/product/241772',
+                                           'graded_prices': {   'grade10': '$306.99',
+                                                                'grade7': '$79.00',
+                                                                'grade8': '$94.00',
+                                                                'grade9': '$106.00',
+                                                                'grade95': '$109.56',
+                                                                'ungraded': '$109.91'},
+                                           'image_url': 'https://assets.tcgdex.net/en/swsh/swsh6/179/high.png',
+                                           'market': 114.47,
+                                           'name': 'Galarian Slowking V',
+                                           'number': '179',
+                                           'pricecharting_url': 'https://pricecharting.com/game/pokemon-chilling-reign/galarian-slowking-v-179',
+                                           'printed_total': 198}],
+                          'code': 'swsh6'}}
