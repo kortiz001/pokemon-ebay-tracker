@@ -1,6 +1,14 @@
-cards_info = {
-    "Paldean Fates": {
-        "code": "sv04.5",
-        "cards": []
-    }
-}
+cards_info = {   'Paldean Fates': {   'cards': [   {   'card_link': 'https://www.tcgplayer.com/product/534919',
+                                          'graded_prices': {   'grade10': '$2,050.00',
+                                                               'grade7': '$472.00',
+                                                               'grade8': '$590.00',
+                                                               'grade9': '$699.50',
+                                                               'grade95': '$797.50',
+                                                               'ungraded': '$650.00'},
+                                          'image_url': 'https://assets.tcgdex.net/en/sv/sv04.5/232/high.png',
+                                          'market': 734.62,
+                                          'name': 'Mew ex',
+                                          'number': '232',
+                                          'pricecharting_url': 'https://pricecharting.com/game/pokemon-paldean-fates/mew-ex-232',
+                                          'printed_total': 91}],
+                         'code': 'sv04.5'}}
