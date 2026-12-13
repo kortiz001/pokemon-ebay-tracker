@@ -1,6 +1,27 @@
-cards_info = {
-    "Paldea Evolved": {
-        "code": "sv02",
-        "cards": []
-    }
-}
+cards_info = {   'Paldea Evolved': {   'cards': [   {   'card_link': 'https://www.tcgplayer.com/product/497606',
+                                           'graded_prices': {   'grade10': '$3,000.00',
+                                                                'grade7': '$189.00',
+                                                                'grade8': '$235.97',
+                                                                'grade9': '$350.00',
+                                                                'grade95': '$500.13',
+                                                                'ungraded': '$286.67'},
+                                           'image_url': 'https://assets.tcgdex.net/en/sv/sv02/203/high.png',
+                                           'market': 299.13,
+                                           'name': 'Magikarp',
+                                           'number': '203',
+                                           'pricecharting_url': 'https://pricecharting.com/game/pokemon-paldea-evolved/magikarp-203',
+                                           'printed_total': 193},
+                                       {   'card_link': 'https://www.tcgplayer.com/product/497629',
+                                           'graded_prices': {   'grade10': '$1,525.00',
+                                                                'grade7': '$51.00',
+                                                                'grade8': '$77.89',
+                                                                'grade9': '$111.45',
+                                                                'grade95': '$123.00',
+                                                                'ungraded': '$79.20'},
+                                           'image_url': 'https://assets.tcgdex.net/en/sv/sv02/226/high.png',
+                                           'market': 83.76,
+                                           'name': 'Maushold',
+                                           'number': '226',
+                                           'pricecharting_url': 'https://pricecharting.com/game/pokemon-paldea-evolved/maushold-226',
+                                           'printed_total': 193}],
+                          'code': 'sv02'}}
