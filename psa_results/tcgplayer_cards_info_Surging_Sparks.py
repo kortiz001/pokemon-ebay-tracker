@@ -1,6 +1,14 @@
-cards_info = {
-    "Surging Sparks": {
-        "code": "sv08",
-        "cards": []
-    }
-}
+cards_info = {   'Surging Sparks': {   'cards': [   {   'card_link': 'https://www.tcgplayer.com/product/590027',
+                                           'graded_prices': {   'grade10': '$641.50',
+                                                                'grade7': '$153.00',
+                                                                'grade8': '$190.90',
+                                                                'grade9': '$200.00',
+                                                                'grade95': '$300.00',
+                                                                'ungraded': '$185.67'},
+                                           'image_url': 'https://assets.tcgdex.net/en/sv/sv08/238/high.png',
+                                           'market': 209.37,
+                                           'name': 'Pikachu ex',
+                                           'number': '238',
+                                           'pricecharting_url': 'https://pricecharting.com/game/pokemon-surging-sparks/pikachu-ex-238',
+                                           'printed_total': 191}],
+                          'code': 'sv08'}}
