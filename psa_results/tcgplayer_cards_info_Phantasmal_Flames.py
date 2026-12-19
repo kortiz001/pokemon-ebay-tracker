@@ -1,1 +1,14 @@
-cards_info = {'Phantasmal Flames': {'cards': [], 'code': 'me02'}}
+cards_info = {   'Phantasmal Flames': {   'cards': [   {   'card_link': 'https://www.tcgplayer.com/product/662185',
+                                              'graded_prices': {   'grade10': '$1,939.34',
+                                                                   'grade7': '$131.00',
+                                                                   'grade8': '$163.13',
+                                                                   'grade9': '$290.00',
+                                                                   'grade95': '$743.19',
+                                                                   'ungraded': '$179.03'},
+                                              'image_url': 'https://assets.tcgdex.net/en/me/me02/130/high.png',
+                                              'market': 180.81,
+                                              'name': 'Mega Charizard X ex',
+                                              'number': '130',
+                                              'pricecharting_url': 'https://pricecharting.com/game/pokemon-phantasmal-flames/mega-charizard-x-ex-130',
+                                              'printed_total': 94}],
+                             'code': 'me02'}}
